@@ -1,4 +1,4 @@
-# Bienvenue sur la page wiki d'array tools!
+# Bienvenue sur la page wiki française d'array tools!
 ### Qu'est ce qu'array tools ?
 Array tools est un addon pour Blender 2.80+ pour créer des séries d'objets avec des options d'aléatoire. Mixez translation, changement d'échelle et rotation dans n'importe quelle direction.
 

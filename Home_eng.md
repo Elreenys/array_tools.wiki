@@ -12,7 +12,7 @@ Plus, there's no way for scale.
 ### How to install the addon ?
 (remove any previous version)
 * download the files (download zip)
-* in Blender, go to edit > user preferences > add-ons > install add-on from file
+* in Blender, go to edit > user preferences > add-ons > install... and select the zip file
 * check the array_tools tab
 
 

@@ -9,7 +9,7 @@ C'est vrai mais pour la rotation, le modificateur n'est pas pratique. Avez-vous 
 ### Comment installer l'addon ?
 (supprimer la version précédente )
 * téléchargez les fichiers (download zip)
-* dans Blender, allez dans éditer > préférences... > add-ons > install
+* dans Blender, allez dans éditer > préférences... > add-ons > install... et sélectionner le fichier zipppé
 * cochez array_tools pour l'activer
 
 
